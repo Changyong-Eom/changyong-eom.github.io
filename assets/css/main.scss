@@ -400,19 +400,6 @@ a.popover-text:hover { color: var(--link); }
   h2:first-child { margin-top: 1.25rem; }
 }
 
-.signature {
-  margin-top: 3.5rem !important;
-  margin-bottom: 1rem;
-  font-family: $font-script;
-  font-size: 2rem;
-  font-weight: 500;
-  color: var(--link);
-  text-align: center;
-  letter-spacing: 0.01em;
-  line-height: 1.2;
-  opacity: 0.85;
-}
-
 // ─── CV / Page ──────────────────────────────────────
 .content ul:not(.nav-links):not(.contact-links) {
   padding-left: 1.3rem;
