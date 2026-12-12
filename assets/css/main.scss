@@ -382,8 +382,8 @@ a.popover-text:hover { color: var(--link); }
   &:hover { color: var(--link); border-color: var(--link); }
 
   &.copied {
-    color: #16a34a;
-    border-color: #16a34a;
+    color: var(--link);
+    border-color: var(--link);
 
     .icon-copy { display: none; }
     .icon-check { display: block; }
